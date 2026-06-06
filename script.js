@@ -1,5 +1,3 @@
-const GEMINI_API_KEY = '';
-
 let isProcessing = false;
 
 const chatArea = document.getElementById('chatArea');
